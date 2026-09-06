@@ -1,4 +1,4 @@
 interface:
   display_name: "Kimu 案例库"
-  short_description: "分开管理公共可核验案例与本机私有教师、课程和学员案例"
+  short_description: "分开管理公共可核验案例与本机私有项目、客户和个人案例"
   default_prompt: "使用 $kimu-case-bank，为这个主题检索公共与私有案例；收录新材料时先判断应进入哪一层。"

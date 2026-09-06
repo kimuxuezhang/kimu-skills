@@ -1,22 +1,23 @@
 # Kimu Skills
 
-Kimu 工具箱是一组可组合的 Agent Skills。统一入口是 `kimu`，日常使用不依赖某个 Agent 的专用斜杠或美元符号语法。
+Kimu 是一组面向商业思考、学习与内容工作的可组合 Agent Skills。教培和知识付费是其中的优势场景之一，但不是工具箱的唯一使用范围。统一入口是 `kimu`，日常使用不依赖某个 Agent 的专用斜杠或美元符号语法。
 
 ## 包含模块
 
 | 模块 | 用途 |
 |---|---|
 | `kimu` | 理解当前任务并路由到合适模块 |
-| `kimu-chatroom` | 多专家视角讨论；教培话题优先选择历史教育家 |
+| `kimu-roundtable` | 多专家圆桌，比较理论分歧与决策条件 |
 | `kimu-learning-coach` | 连续、自适应的主题学习与读书共学 |
-| `kimu-concept-clarifier` | 通用概念拆解，重点澄清教培与知识付费中的模糊用语 |
-| `kimu-teacher-business-diagnosis` | 教师、教培与知识付费商业模式诊断 |
+| `kimu-concept-clarifier` | 把模糊说法变成有标准、有边界的工作定义 |
+| `kimu-business-diagnosis` | 通用商业模式诊断，包含内容、知识产品与教培场景 |
 | `kimu-case-bank` | 公共可核验案例与本机私有案例的分层管理 |
 | `kimu-viewpoint-script` | 课程材料转观点提词稿 |
+| `kimu-counter-consensus-reasoning` | Kimu 反共识推理（Kimu Counter-Consensus Reasoning），识别错误共识并建立更准确的判断 |
 
 ## 一句话安装
 
-仓库访问者已登录 GitHub 且具备本私有仓库权限时，在终端运行：
+本仓库公开可访问。在终端运行：
 
 ```bash
 npx -y skills add kimuxuezhang/kimu-skills -g --all
@@ -45,29 +46,54 @@ Kimu：帮我判断现在该用哪个工具处理这个问题。
 也可以直达模块：
 
 ```text
-Kimu 聊天室：请让三位合适的历史教育家讨论“线上课程能否替代线下教学”。
+Kimu 圆桌会议：请推荐三位视角不同的专家讨论“低价产品是否适合早期增长”。
 Kimu 学习教练：请带我学习《纳瓦尔宝典》这本书。
 Kimu 概念澄清：拆解“个人品牌”这个概念。
-Kimu 教师商业模式诊断：我的线下授课产能已经占用一半，帮我判断下一阶段该验证什么。
+Kimu 商业模式诊断：我们有客户但利润一直很低，帮我判断主要约束。
 Kimu 案例库：为这个观点找一个可核验案例。
 Kimu 观点提词稿：把这份课程材料提炼成授课观点大纲。
+Kimu 反共识推理：检查这份文稿中的错误共识和因果问题。
 ```
 
 Codex、Claude Code 等宿主可能额外提供 `$技能名` 或斜杠命令，但这些只是宿主快捷方式，不是 Kimu 的跨平台使用前提。
 
 ## 更新
 
-仓库发布新版本后，已通过 Skills CLI 安装的用户可运行：
+### 从 v0.3.0 升级
+
+v0.4.0 修改了两个已有模块的技术名称。先移除旧名称：
 
 ```bash
-npx -y skills update kimu kimu-chatroom kimu-learning-coach kimu-concept-clarifier kimu-teacher-business-diagnosis kimu-case-bank kimu-viewpoint-script -g -y
+npx -y skills remove kimu-chatroom kimu-teacher-business-diagnosis -g -y
+```
+
+如果曾经单独安装过 `kimu-consensus-deconstruction`，再运行：
+
+```bash
+npx -y skills remove kimu-consensus-deconstruction -g -y
+```
+
+然后重新安装完整工具包：
+
+```bash
+npx -y skills add kimuxuezhang/kimu-skills -g --all
+```
+
+WorkBuddy 手动安装用户需要删除旧名称对应的模块，再重新上传新版 `skills/` 下的 8 个模块。
+
+### 后续版本更新
+
+已经安装 v0.4.0 或更高版本时，可运行：
+
+```bash
+npx -y skills update kimu kimu-roundtable kimu-learning-coach kimu-concept-clarifier kimu-business-diagnosis kimu-case-bank kimu-viewpoint-script kimu-counter-consensus-reasoning -g -y
 ```
 
 通过 WorkBuddy 手动上传的用户需要重新下载并覆盖旧版本。
 
 ## 许可证
 
-当前版本为 `0.3.0`，采用 [CC BY-NC 4.0](LICENSE) 非商业许可。
+当前版本为 `0.4.0`，采用 [CC BY-NC 4.0](LICENSE) 非商业许可。
 
 - 可以下载、使用、分享和修改；
 - 使用或修改后发布时必须署名 Kimu，并说明是否改动；

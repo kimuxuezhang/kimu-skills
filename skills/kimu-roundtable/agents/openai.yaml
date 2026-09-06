@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kimu 圆桌会议"
+  short_description: "组织真正相关的多专家圆桌，比较理论分歧、现实证据与决策条件"
+  default_prompt: "使用 $kimu-roundtable，为当前问题选择真正相关、视角不同的专家，并组织一场有交锋的圆桌会议。"

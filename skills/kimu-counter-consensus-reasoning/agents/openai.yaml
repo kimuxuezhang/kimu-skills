@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kimu 反共识推理"
+  short_description: "识别错误共识与形成机制，建立更准确、可论证且可传播的非共识判断"
+  default_prompt: "使用 $kimu-counter-consensus-reasoning（Kimu 反共识推理），检查这份观点中的错误共识，并建立更准确的反共识推理。"

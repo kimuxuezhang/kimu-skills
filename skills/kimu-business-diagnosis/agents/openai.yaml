@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kimu 商业模式诊断"
+  short_description: "诊断商业模式的阶段、主要约束、关键产能与下一项最小验证"
+  default_prompt: "使用 $kimu-business-diagnosis，检查我的业务处于什么阶段，找出主要约束和下一项最小验证。"
