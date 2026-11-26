@@ -1,0 +1,4 @@
+interface:
+  display_name: "kimu-video-production"
+  short_description: "Create split-screen talking-head videos with captions"
+  default_prompt: "用 $kimu-video-production 把这份口播 MP4 和同版 SRT 做成竖屏上下分屏审片版。"

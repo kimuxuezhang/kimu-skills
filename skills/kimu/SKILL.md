@@ -1,6 +1,6 @@
 ---
 name: kimu
-description: Kimu 工具箱的统一入口，根据用户想得到的结果，在多专家圆桌、主题或读书学习、概念澄清、商业模式诊断、案例库、观点提词稿和 Kimu 反共识推理之间选择合适模块。用户输入“Kimu：”、第一次使用工具箱或不知道下一步时使用。
+description: Kimu 工具箱的统一入口，根据用户想得到的结果，在多专家圆桌、主题或读书学习、概念澄清、商业模式诊断、案例库、观点提词稿、Kimu 反共识推理和上下分屏视频制作之间选择合适模块。用户输入“Kimu：”、第一次使用工具箱或不知道下一步时使用。
 ---
 
 # Kimu 工具箱
@@ -28,6 +28,7 @@ Kimu：{用户的问题或任务}
 | 从公共可核验层与本机私有层查找、核验或收录案例 | `kimu-case-bank` |
 | 把长课程材料提炼成可直接讲授的观点提词稿 | `kimu-viewpoint-script` |
 | 检查流行观点的事实与推理，建立更准确的非共识判断 | `kimu-counter-consensus-reasoning` |
+| 把口播 MP4 和同版 SRT 做成上下分屏审片，增加图解、截图或字幕 | `kimu-video-production` |
 
 ## 路由协议
 
@@ -59,6 +60,7 @@ Kimu：{用户的问题或任务}
 - [Kimu 案例库](../kimu-case-bank/SKILL.md)
 - [Kimu 观点提词稿](../kimu-viewpoint-script/SKILL.md)
 - [Kimu 反共识推理](../kimu-counter-consensus-reasoning/SKILL.md)
+- [Kimu 上下分屏视频](../kimu-video-production/SKILL.md)
 
 如果目标模块缺失或宿主无法读取它，准确说明缺少哪个模块，不凭记忆伪造其流程。
 
