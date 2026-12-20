@@ -1,0 +1,4 @@
+interface:
+  display_name: "访谈视频剪辑组"
+  short_description: "剪师生问答和长访谈，按发言选镜，做开篇目录、进度条和同框封面"
+  default_prompt: "用 $kimu-interview-edit 剪这期访谈，保留真实问答，交付含开篇目录和章节进度条的整片。"

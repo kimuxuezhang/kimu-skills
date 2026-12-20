@@ -1,0 +1,4 @@
+interface:
+  display_name: "日常视频剪辑组"
+  short_description: "剪单人讲题和日常口播，去重录、校字幕、补图解并选实拍封面"
+  default_prompt: "用 $kimu-daily-edit 剪这段讲题视频，保留解题步骤，交付完整成片和三张实拍封面候选。"
